@@ -8,4 +8,4 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
-      - run: php -l reservation.php
+      - run: php -l Reserv.php
