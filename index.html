@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Location de voitures</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Location de voitures</h1>
+    <p>Choisissez une voiture et remplissez le formulaire pour reserver</p>
+  </header>
+
+  <main>
+    <section id="voitures">
+      <h2>Voitures disponibles</h2>
+      <table>
+        <thead>
+          <tr><th>Voiture</th><th>Prix par jour</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>BMW X5</td><td>25 000 FCFA</td></tr>
+          <tr><td>FORD RAPTOR 2026</td><td>45 000 FCFA</td></tr>
+          <tr><td>MASSERATI</td><td>60 000 FCFA</td></tr>
+          <tr><td>Mercedes Classe C</td><td>80 000 FCFA</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="reservation">
+      <h2>Formulaire de reservation</h2>
+      <form id="formLocation">
+        <label>
+          Nom complet
+          <input type="text" name="nom" required>
+        </label>
+
+        <label>
+          Numero de permis
+          <input type="text" name="permis" required>
+        </label>
+
+        <label>
+          Lieu de residence
+          <input type="text" name="residence" required>
+        </label>
+
+        <label>
+          Voiture choisie
+          <select name="voiture" required>
+            <option value="">-- choisir une voiture --</option>
+            <option value="BMW X5">BMW X5 (25 000 FCFA / jour)</option>
+            <option value="=FORD RAPTOR 2026">=FORD RAPTOR 2026 (45 000 FCFA / jour)</option>
+            <option value="MASSERATI">MASSERATI (60 000 FCFA / jour)</option>
+            <option value="Mercedes Classe C">Mercedes Classe C (80 000 FCFA / jour)</option>
+          </select>
+        </label>
+
+        <label>
+          Duree de location (en jours)
+          <input type="number" name="duree" min="1" required>
+        </label>
+
+        <label class="case">
+          <input type="checkbox" required>
+          Je paierai en especes a la remise du vehicule
+        </label>
+
+        <button type="submit">Valider la reservation</button>
+      </form>
+
+      <p id="message"></p>
+    </section>
+  </main>
+</body>
+</html>
